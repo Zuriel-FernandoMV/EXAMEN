@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="./css/index.css">
+    <meta charset="UTF-8">
+    <title>PRODUCTOS</title>
+</head>
+<body>
+
+<header>
+    <h1>PRODUCTOS</h1>
+    <i class="bi bi-x-lg"></i>
+    <form id="formularioNuevo">
+    <input type="text" id="InputNombre" placeholder="Nombre producto">
+    <input type="number" id="InputPrecio" placeholder="Precio">
+    <button type="submit">Agregar</button>
+    </form>
+</header>
+
+<table>
+
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Operaciones</th>
+        </tr>
+    </thead>
+
+    <tbody id="tabla"></tbody>
+
+</table>
+
+<script src="js/ObtenerProducto.js"></script>
+<script src="js/EliminarProducto.js"></script>
+<script src="js/AgregarProducto.js"></script>
+</body>
+</html>
